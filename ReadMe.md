@@ -13,7 +13,7 @@ color-overlay DICOM back into Orthanc as a new series under the same study.
 - **Full DICOM hierarchy navigation** — search patients, studies, series,
   and instances with flexible filters.
 - **One-shot natural-language tools** — resolve common requests (e.g. "run
-  segmentation on Stuart Bruce's study") in a single tool call instead of
+  segmentation on Patient's study") in a single tool call instead of
   chaining 4–5 calls by hand.
 - **PDF report extraction** — pull text out of Encapsulated PDF instances
   (scanned radiology reports) stored in Orthanc.
@@ -200,7 +200,7 @@ Wire the server in via `MCPServerAdapter`, pointing it at the same
 
 ## Example prompts
 
-- *"Find Stuart Bruce's most recent study and run nerve segmentation on it."*
+- *"Find Patient's most recent study and run nerve segmentation on it."*
 - *"What does the report say for the latest study on patient MRN12345?"*
 - *"List the series in study `1.2.840.113619...`."*
 - *"Process the current study with a lower classification threshold, 0.3."*

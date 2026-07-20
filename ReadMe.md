@@ -1,4 +1,4 @@
-# Orthanc Nerve Segmentation MCP Server
+# Orthanc DICOM + Nerve Segmentation MCP Server
 
 An MCP (Model Context Protocol) server that lets any MCP client — Claude
 Desktop, Claude Code, CrewAI agents, or the MCP Inspector — navigate an
